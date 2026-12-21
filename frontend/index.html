@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Our Notes · 拼贴工作台</title>
+<style>
+:root{font-family:"Microsoft YaHei",system-ui,sans-serif;color:#253344;background:#f3f5f8;font-size:14px}*{box-sizing:border-box}body{margin:0}header{background:#172b43;color:#fff;padding:23px max(28px,calc((100vw - 1400px)/2));display:flex;justify-content:space-between;align-items:center}h1{font-size:23px;margin:0 0 6px;letter-spacing:1px}header p{margin:0;color:#bac9da}small,.muted{color:#718196;line-height:1.7}.badge{border:1px solid #50647c;border-radius:20px;padding:7px 14px;font-size:12px}main{max-width:1456px;margin:24px auto;padding:0 28px;display:grid;grid-template-columns:340px 1fr;gap:22px}.panel{background:#fff;border:1px solid #e1e6ed;border-radius:16px;padding:22px;margin-bottom:20px;box-shadow:0 3px 12px #14253904}h2{font-size:17px;margin:0 0 18px;display:flex;gap:9px;align-items:center}.num{background:#eaf1ff;color:#306cd1;border-radius:7px;padding:3px 8px;font-size:13px}label{display:block;font-size:13px;margin:16px 0 7px}input,select,button{font:inherit}input:not([type=checkbox]):not([type=range]),select{width:100%;padding:10px 11px;border:1px solid #d6dee9;border-radius:8px;background:#fff;color:#253344}input[type=range]{width:100%;accent-color:#3475df}button{border:0;border-radius:9px;padding:11px 17px;cursor:pointer;font-weight:600;background:#edf2f8;color:#3d5671;transition:.15s}button:hover:not(:disabled){filter:brightness(.96);transform:translateY(-1px)}button:disabled{opacity:.42;cursor:default}.primary{background:#3475df;color:#fff}.go{background:#168271;color:white}.danger{background:#fff0ee;color:#c85645}.wide{width:100%;margin-top:12px}.drop{border:2px dashed #c5d4e8;border-radius:12px;padding:25px 12px;text-align:center;background:#f7faff;cursor:pointer}.drop strong{display:block;margin:8px 0}.drop small{font-size:12px}.row{display:flex;gap:10px;align-items:center}.row>*{flex:1}.note{border-left:3px solid #cbd9ed;background:#f7f9fc;padding:11px 13px;font-size:12px;line-height:1.8;border-radius:0 8px 8px 0}.warning{border-color:#e5bc79;background:#fffbf3}.compare{display:grid;grid-template-columns:1fr 1fr;gap:15px}.visual{border-radius:11px;overflow:hidden;border:1px solid #e1e6ed;background:repeating-conic-gradient(#f0f3f7 0% 25%,#fff 0% 50%) 0 0/20px 20px;min-height:240px;display:flex;align-items:center;justify-content:center;position:relative}.visual img,.visual video{width:100%;display:block;max-height:430px;object-fit:contain}.visual canvas{width:100%;display:none;touch-action:none}.placeholder{color:#99a7b7;text-align:center;line-height:2}.caption{font-size:12px;color:#718196;margin:9px 0}.bar{height:6px;background:#eaf0f8;border-radius:6px;margin-top:16px;overflow:hidden}.bar i{display:block;height:100%;background:#3475df;width:0;transition:width .3s}#status{font-size:13px;line-height:1.8;min-height:23px}#error{color:#b14435;white-space:pre-wrap;line-height:1.8}#log{font-size:12px;color:#748399;max-height:130px;overflow:auto;white-space:pre-wrap;background:#f8fafc;border-radius:8px;padding:12px;margin-top:12px}.frames{display:flex;gap:10px;overflow:auto;padding:12px 0}.frame{min-width:132px;max-width:132px;border:2px solid #e0e7f0;border-radius:9px;overflow:hidden;cursor:pointer;background:#fff}.frame.active{border-color:#3475df}.frame img{width:100%;display:block}.frame span{padding:7px;display:block;font-size:11px}.frame input{margin:0 6px 8px;accent-color:#3475df}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.stats{display:flex;gap:20px;padding:14px 0;flex-wrap:wrap}.stats b{font-size:19px;color:#264b7c}.stats span{font-size:12px;color:#77869a;margin-left:5px}.hidden{display:none!important}.step3{border-color:#c2dfd8}.check{display:flex;align-items:center;gap:9px;line-height:1.7}.check input{accent-color:#168271}.check span{flex:1}footer{max-width:1400px;margin:0 auto 24px;color:#8b97a6;font-size:12px;padding:0 28px}@media(max-width:950px){main{grid-template-columns:1fr}.compare{grid-template-columns:1fr}.visual{min-height:190px}header{padding:20px}.badge{display:none}}
+
+button.pressed:not(:disabled),.drop.pressed{filter:brightness(.78);transform:translateY(1px);box-shadow:inset 0 2px 4px #0002}
+button:active:not(:disabled){filter:brightness(.8);transform:translateY(1px)}
+button.busy{filter:brightness(.88);cursor:progress;position:relative}
+button.busy:after{content:'';display:inline-block;width:11px;height:11px;margin-left:8px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .65s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.done-flash{box-shadow:0 0 0 3px #69bca855}.check{padding:7px 9px;border-radius:7px;transition:background .08s,box-shadow .08s}.check:has(input:checked){background:#e8f5ef;box-shadow:inset 0 0 0 1px #acdac8}.check:has(input:disabled){color:#8190a3;background:#f3f5f8}.check.pressed,input.pressed{filter:brightness(.87)}input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #7baaf280;outline-offset:2px}#gateReason{font-size:12px;margin:8px 0}#connectionBanner{border:1px solid #e7bd78;background:#fff7e6;line-height:1.8}
+button.busy:disabled{opacity:.8}
+body:not(.cardMode) .card-only,.cardMode .normal-only{display:none}
+.cardMode #styleHelp{display:block;margin-top:6px}
+body:not(.portrait) .portrait-only,.portrait .native-only{display:none}
+.portrait .compare{grid-template-columns:1fr}.portrait #styleHelp{display:block;margin-top:6px}
+.portrait-note{border-color:#369e90;background:#eef9f6;color:#205e57}
+#portraitResult summary{cursor:pointer;color:#3063ab;padding:14px 0}
+#portraitResult .actions{align-items:center;justify-content:space-between}
+#portraitDownload{padding:10px 15px;border-radius:9px;font-weight:600;text-decoration:none}
+.step3{scroll-margin-top:18px}.step3 .row>div{min-width:0}.step3 label{margin:8px 0}
+#deviceLock{font-size:13px;overflow-wrap:anywhere}.jump{color:#a9e4dc;text-decoration:none;border:1px solid #77aca9;border-radius:9px;padding:9px 14px;white-space:nowrap}
+#timelineTools{border:1px solid #d7e3f3;border-radius:12px;margin:14px 0 8px;background:#f8fafd;padding:12px 15px}
+#timelineTools summary{cursor:pointer;color:#265ca6;font-weight:600;font-size:14px}
+#timelineTools button,.compact button{font-size:13px;padding:8px 11px}
+#timelineError{color:#a1442c;display:block;margin-top:5px}
+.compact,.stripBar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}
+.stripBar input[type=number]{max-width:94px;min-width:72px;padding:7px}
+.stripBar label{display:inline-flex;align-items:center;gap:6px;margin:0;font-size:13px}
+#filmstrip{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(128px,100%),1fr));gap:8px}
+#filmstrip button{padding:3px 3px 6px;border:2px solid #dce5f0;background:white;position:relative;color:#375170;font-size:12px;font-variant-numeric:tabular-nums}
+#filmstrip img{width:100%;aspect-ratio:16/9;object-fit:contain;display:block;border-radius:5px;background:#e6ebf2;margin-bottom:4px}
+#filmstrip [aria-pressed=true]{background:#e8efff;border-color:#366ce1}
+#filmstrip [aria-pressed=true]::after{content:"✓";position:absolute;top:7px;right:7px;border-radius:50%;width:21px;line-height:21px;background:#275fd6;color:white}
+#filmstrip button:hover{border-color:#7193c7}
+#timeline{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#timeline button{padding:5px 9px;background:#e7effe;color:#215394}
+#recommendation{padding:10px 12px;margin-top:9px;border-radius:8px;background:#eff6ff;color:#325d92;line-height:1.65}
+#suggestion{color:#426892;font-size:13px;line-height:1.65}
+#checkpoints{border:1px solid #d6e1f0}#recoveryList a{display:block;color:#275fb7;padding:8px 0;overflow-wrap:anywhere}
+#resumeBox{padding:12px 16px;background:#eef8f6;margin:12px 0;border-radius:10px}
+#resumeTitle{font-size:15px;color:#185d54;line-height:1.7;margin:0 0 6px}
+#selectionTools,#galleryNav{margin:0 0 10px}
+#sampleActions button{flex:1 1 100px}
+#sampleActions{margin-top:8px}
+main>div,main>aside{min-width:0}
+#targetPanel{background:#f6f9fc;padding:12px 16px;border-radius:10px}
+#executeInfo{overflow-wrap:anywhere}
+@media(max-width:700px){header{gap:8px;flex-wrap:wrap}.badge{display:none}}
+</style></head><body>
+<header><div><h1>Our Notes · 拼贴工作台</h1><p class="native-only">先看成品，再把它摆进名片。</p><p class="portrait-only">离线人像 · 仅预览与下载</p></div><span class="badge" id="connectionText">正在连接本机后台…</span><a href="#install" class="jump" id="goInstall">实装到模拟器 ↓</a></header>
+<main><aside>
+<section class="panel hidden" id="checkpoints"><h2>继续之前的实装</h2><small>打开记录只读取进度，不会操作游戏。</small><div id="recoveryList"></div></section>
+<section class="panel"><h2><span class="num">1</span> 导入画面</h2><div class="drop" id="drop"><span style="font-size:28px;color:#6d90bf">＋</span><strong>选择或拖入图片 / 视频</strong><small>PNG、JPG、WebP · MP4、MOV、AVI、WebM<br>最多 200 MB</small></div><input id="file" type="file" accept=".png,.jpg,.jpeg,.webp,.bmp,.mp4,.mkv,.mov,.avi,.webm" hidden><p id="filename" class="muted"></p>
+<label for="device" id="deviceLabel">素材与实操设备</label><select id="device"></select><small class="native-only">使用该配置对应的持有记录。换账号后，请先重新扫描。</small>
+<div class="native-only normal-only"><label for="subject">画面范围</label><select id="subject"><option value="auto">自动提取主体</option><option value="whole">保留完整画面</option><option value="box">框选主体后提取</option></select><small id="boxHelp" class="hidden">请在右侧原图上拖出矩形。视频的框选范围会用于所选每一帧。</small></div>
+<label for="style">拼贴方式</label><select id="style" aria-describedby="styleHelp"><option value="silhouette">黑白剪影</option></select><small id="styleHelp">用整张黑底和笔记纸拼出剪影。</small>
+<small id="modelHint" class="hidden">当前仅有黑白剪影。需要生成人像，请按 docs/SETUP.md 安装人像组件后刷新。</small>
+<p class="card-only note portrait-note"><strong>按实装素材重新拼贴</strong><br>可用颜色比离线版少，请以本次预览为准。勾选、确认后仍需单独点击实装。</p>
+<p class="portrait-only note portrait-note"><strong>仅离线 · 不支持实装</strong><br>只使用所选配置的本地库存，每帧最多 200 层。建议选用正脸，部分快速转头或非正脸画面暂不支持。</p>
+<div class="native-only normal-only">
+<label>图层上限 <b id="budgetLabel">180</b> / 200</label><input id="budget" type="range" min="32" max="200" value="180" step="1"><small id="budgetPolicy">最多180层，含全部遮挡层；有细节收益就继续添加，收益不足时允许少用，不凑层数。</small>
+<label for="quality">生成精细度</label><select id="quality"><option value="quick">快速试稿</option><option value="standard" selected>标准</option><option value="detail">细致 · 耗时更长</option></select>
+</div>
+<div id="videoOptions" class="hidden">
+<div class="native-only"><label for="sampling">视频取帧</label>
+<select id="sampling"><option value="smart">智能取帧 · 按画面变化</option><option value="fixed">固定采样率</option><option value="all">逐帧 · 全部原帧</option><option value="manual">手动选帧</option></select>
+<div id="recommendation" role="status"></div>
+<div class="compact" id="sampleActions"><button id="useRate">用推荐帧率</button><button id="editSamples">预选并编辑</button></div>
+<div class="row"><div id="rateBox"><label for="fps">每秒采样数</label><input id="fps" type="number" min=".000001" step="any" value="1" required></div>
+<div id="limitBox"><label for="maxframes">最多取几张（可选）</label><input id="maxframes" type="number" min="1" step="1" placeholder="留空取完所选范围"></div></div></div>
+<div id="clipRange" class="row"><div><label for="start">起点（秒）</label><input id="start" type="number" min="0" max="86400" value="0" step="any" required></div>
+<div><label for="duration">时长（秒）</label><input id="duration" type="number" min=".001" max="86400" step="any" placeholder="至片尾"></div></div>
+<small class="portrait-only">离线效果视频按每秒 10 次跟踪，眨眼时补过渡帧。单段 0.2～20 秒，留空取 5 秒。可另外导出带原声的成品。</small>
+<div class="native-only"><small id="sampleCount"></small><small id="timelineError" role="status"></small>
+<small>每张画面取自一个真实原帧。离线生成不限制张数，耗时和磁盘用量随数量增加。实装每批最多 90 张。</small></div>
+</div>
+<button id="generate" class="primary wide" disabled>生成离线预览</button><button id="stop" class="danger wide hidden">停止当前任务</button></section>
+<section class="panel native-only"><h2>这版能做什么</h2><p class="note">使用已持有且经过实机校准的素材；真实颜色、白边、纸纹与尺寸限制会保留。复杂眼口与曲线仍可能简化，请以预览为准。</p><small>生成和确认预览不会连接模拟器。实装目前需要已校准的名片主页，且有足够空位；不会覆盖原有作品。</small></section>
+</aside><div>
+<div id="connectionBanner" class="panel warning hidden" role="status">本机后台连接中断，正在重连；不会自动重复提交操作。若未恢复，请双击“拼贴工作台.cmd”。<button id="reconnect">现在重新连接</button></div><section class="panel"><h2><span class="num">2</span> 对比与检查</h2><div class="compare" id="originalPair"><div><div class="visual" id="sourceBox"><span class="placeholder" id="sourceEmpty">导入一张图片<br>或一段视频</span><img id="sourceImg" class="hidden"><video id="sourceVideo" class="hidden" controls></video><canvas id="roiCanvas"></canvas></div><div class="caption" id="sourceCaption">原始画面</div></div><div class="native-only"><div class="visual"><span class="placeholder" id="previewEmpty">预览将在这里显示<br>生成完成前不会操作游戏</span><img id="preview" class="hidden"></div><div class="caption" id="previewCaption">拼贴成品预览</div></div></div>
+<details class="native-only hidden" id="timelineTools"><summary id="timelineSummary">浏览原帧与手动选帧</summary>
+<div class="stripBar"><label>原帧号 <input id="jumpFrame" type="number" min="0" step="1" value="0"></label>
+<button id="jump">定位</button><label>秒 <input id="atTime" type="number" min="0" step="any" value="0"></label>
+<button id="addTime">按秒添加</button><button id="pickNow">取播放器当前帧</button><button id="watchSource">播放原视频</button></div>
+<small>从 #0 开始编号。点击下方原帧可选中或取消，选中的画面按原片顺序生成。定位只查看，不会改变选帧。</small>
+<div class="stripBar"><button id="prevPage">上一页</button><span id="pageInfo" class="muted"></span><button id="nextPage">下一页</button>
+<button id="selectPage">选中本页</button><button id="removePage">移除本页</button></div>
+<div id="filmstrip"></div>
+<div class="compact"><button id="fromPicks">载入已勾选成品</button><button id="clearTimes">清空手选</button><button id="autoTimes">恢复智能</button><small id="suggestion"></small></div>
+<div id="timeline"></div></details>
+<div id="portraitResult"  class="portrait-only hidden">
+  <div class="visual" id="portraitPreview"></div>
+  <div class="actions"><strong id="portraitStats"></strong><a id="portraitDownload" class="primary">下载纯成品</a></div>
+  <p id="portraitFallback" class="note warning hidden"></p>
+  <button type="button" id="useCard" class="wide">切换到增强人像，按实装素材重新生成</button>
+  <details id="portraitReview"><summary>查看原片与拼贴对照（仅本机）</summary><div class="visual" id="portraitComparison"></div></details>
+</div>
+<div class="native-only">
+<p id="previewWarning" class="note hidden" role="status"></p>
+<div class="stats"><div><b id="layerStat">—</b><span>当前帧图层</span></div><div><b id="frameStat">—</b><span>已生成画面</span></div><div><b id="pickStat">—</b><span>已勾选</span></div></div>
+<div class="compact hidden" id="selectionTools"><button id="pickAll">全选</button><button id="pickNone">清空勾选</button><button id="pickFit">按 Set 容量等距选取</button><small id="pickInfo"></small></div>
+<div id="frames" class="frames"></div><div class="actions"><div class="compact hidden" id="galleryNav"><button id="prevGallery">上一组成品</button><small id="galleryInfo"></small><button id="nextGallery">下一组成品</button></div><button id="play" disabled>播放拼贴预览</button><button id="export" disabled>导出所选预览与布局</button></div></div>
+<div class="hidden" id="movieTools"><div class="compact"><button id="movie" class="primary" disabled>导出原声视频 · MP4</button><small id="movieStatus" role="status"></small></div>
+<small id="movieHint">保留所选片段的原声和时长。每张拼贴保持到下一张，首尾用最近的选中画面补足。原片无声时导出静音视频。</small></div>
+<div class="bar"><i id="progress"></i></div><p id="status">等待导入文件。</p><p id="error"></p><div id="errorTools" class="hidden"><button type="button" id="copyReport">复制 AI 修复报告</button><small id="reportHint" class="muted" role="status"></small></div><details><summary class="muted">查看进度记录</summary><div id="log"></div></details></section>
+<section id="install" class="panel step3"><h2><span class="num">3</span> 实装到模拟器</h2>
+<div class="portrait-only"><p class="note warning">当前人像是离线效果稿，部分素材无法直接摆放。切换后请重新生成、核对发色和表情，再确认实装。</p><button id="convertCard" class="primary">切换到增强人像 · 可实装</button></div>
+<div class="native-only" id="targetPanel"><div class="row"><div><label for="firstSet">起始 Set</label><select id="firstSet"></select></div><div><label for="lastSet">结束 Set</label><select id="lastSet"></select></div></div>
+<label class="check"><input type="checkbox" id="locked"><span id="deviceLock">锁定所选模拟器配置</span></label>
+<small>每个 Set 有 9 个位置，最多 10 页。开始实装后先按页检查空位，整批放得下才新建。锁定配置不会连接游戏。</small></div><p id="executeInfo" class="note">请先生成并检查预览。</p><div class="hidden" id="resumeBox"><h3 id="resumeTitle"></h3><small id="resumeHelp"></small>
+<label class="check"><input type="checkbox" id="sameScene"><span>已核对原账号、模拟器及现场，继续这批已批准的名片。</span></label>
+<button class="go" id="resume" disabled>核对现场并从断点继续</button></div>
+<label class="check" id="reviewLabel"><input type="checkbox" id="reviewed"  disabled><span>我已检查所选画面，接受当前拼贴效果。</span></label><p id="gateReason" class="muted" aria-live="polite">先生成预览。</p><div class="actions" id="approvalActions"><button id="approve" disabled>确认所选预览</button><button id="execute" class="go" disabled>实装到模拟器</button></div><button id="pause" class="danger wide hidden">暂停实装</button><small>实操前请自行打开模拟器，停在任一编号 Set 的名片主页，核对游戏账号。执行期间请勿手动操作。关闭网页不会停止后台任务；需要时请点击“暂停实装”。重开页面可以从实装记录继续。如果无法确认现场，会停下来提示原因。</small></section>
+</div></main><footer>OurNotes-Namecard · 本地主功能版。每张上限 200 层；绘制速度随选材与变换而变，不保证 200 层 / 5 分钟。</footer>
+<script>window.STUDIO_TOKEN='__STUDIO_TOKEN__';window.STUDIO_VERSION='__STUDIO_VERSION__';</script><script src="/app.js"></script></body></html>

@@ -1,0 +1,91 @@
+{
+  "commit": "98a9fb480fa04bdd96acbe4d98da191a898267f3",
+  "source_zip_sha256": "2a4555317ba525fe89c6e9f9c31844518d7134c257f7b51bd80f89c8e7df73b0",
+  "files": {
+    "LICENSE": "98554d8514a21c4578b3e34e40e87b9cd5168e46d46662a1bbe5d8e098f66b12",
+    "README.md": "54f2d8910e7eec3311d3394f44545e3766fa6e84c024896cda6a5a90d1c654d6",
+    "THIRD_PARTY_LICENSES.md": "cba3c5cca6875f741e5b90dd98da8185459adeb8d490852ca31f7c53a0fcd822",
+    "anime_face_detector/__init__.py": "1a8998d80a6b84b87c21a8ba20f6503394d8135898091f749a12903f1d6602d8",
+    "anime_face_detector/_face.py": "fc97259cd5c80b8ddd134d1d7184cf1cabd3afd2fce92b4593a760323011f37c",
+    "anime_face_detector/_landmark.py": "ac1ec7472c2966cf66cf3d95e7f9141aff5f8b2fa6f21040e4458a31d4f4342a",
+    "anime_face_detector/_vendor/LICENSE.mmdetection": "874b8b2e6f12306a1ff7812c068a0dbf880418b8ac1f7190382bd6c6da9f23a1",
+    "anime_face_detector/_vendor/LICENSE.mmpose": "aa2c6f3408169b96e5547c875deb481c91502514c1885fa0acb4b596c8909cb9",
+    "anime_face_detector/_vendor/__init__.py": "7375a3624a30f5a48aad3998a258caf076dc29220ee71a13d4161391c584d229",
+    "anime_face_detector/_vendor/mmcv/__init__.py": "05331d09bb11daa7e02b148a1c36ef3d0d3f2625fb421e7ce4321d806e3b894f",
+    "anime_face_detector/_vendor/mmcv/conv_module.py": "6f8ed7b5fafdb533fd3a10e43ae4dfb06f17295af573842a885dc7646d8f3f01",
+    "anime_face_detector/_vendor/mmcv/nms.py": "cf30894a68bd85e0dc1e2f3bf5538a9fa1b7fc665a834809892f5e2a9a1e9fc7",
+    "anime_face_detector/_vendor/mmdet/__init__.py": "42da44e07b312eeb7c1968d8624cd943993776eef927d6794c5b1ff395b91175",
+    "anime_face_detector/_vendor/mmdet/anchor_generator.py": "eaae90484d4e9a3c5c26ec925344b5dfc502d202463d66bcfa539b435ff071ee",
+    "anime_face_detector/_vendor/mmdet/bbox_coders.py": "77eebd30791096ce791c285621b21b0b31ced0935286ed81714a4c37635033e1",
+    "anime_face_detector/_vendor/mmdet/bbox_head.py": "5363e46d774ee6193b904f7add5e9501a2285d232b7bf345eb93ae6b69abe0b7",
+    "anime_face_detector/_vendor/mmdet/bbox_nms.py": "7a6f49a930019a5a34f050fa03b85723c019a2db15d46ad8021bf7de631756a5",
+    "anime_face_detector/_vendor/mmdet/darknet.py": "de5443a8d5e32b1f3ae535eb23960bb6b8a822971c8e4c62cf370d70d4e021d8",
+    "anime_face_detector/_vendor/mmdet/fpn.py": "80d546a85c15f816b7f888f7388b8381cf7e3fb62e19ecf219722d59572b3a97",
+    "anime_face_detector/_vendor/mmdet/resnet.py": "182b6b75f3b60932f4d5987302c061777a651ab416a39d047ba6ef2402c6e678",
+    "anime_face_detector/_vendor/mmdet/roi_extractor.py": "1d9403386b4a9c789aa3934c6e70f8bee72c9ed14875f32dd903d8da1b8c8040",
+    "anime_face_detector/_vendor/mmdet/rpn_head.py": "cbcf61be52d0d4893f3ac98c6fd604d889399d293f37969e228e6ff2dd4630d5",
+    "anime_face_detector/_vendor/mmdet/standard_roi_head.py": "ea279d37de8b9d6fc342c5e5ed274ecb33116b54c878e620fcae57ff96e811de",
+    "anime_face_detector/_vendor/mmdet/yolo_head.py": "d7fb2b82f977c3cce631e9b41981d170bd67cda3a61528cd8f2e3a5f8100b130",
+    "anime_face_detector/_vendor/mmdet/yolo_neck.py": "a656d461f13a652f0905df7a27cc55d5cabce05eff935d4750b9e1a999d55939",
+    "anime_face_detector/_vendor/mmpose/__init__.py": "799951696c55ef2c7f728d70a9c97c4edb70a75e41697bc03de783ba3c4702fb",
+    "anime_face_detector/_vendor/mmpose/bbox_transforms.py": "916d6b63b8c22c9ea5212684510d656b0aeb3fee05b809402285741b896fdea9",
+    "anime_face_detector/_vendor/mmpose/hrnet.py": "df67d5305b7482989a974280c9508c1d91f6016227ec7a103451c547ae62ecbf",
+    "anime_face_detector/_vendor/mmpose/post_transforms.py": "df0f1f9718fce49ca9568b40d6925d7fcb276ab42462db28b7b78277a69ee435",
+    "anime_face_detector/_vendor/mmpose/resnet.py": "ac2f5dd859bb737b5c00c73daeb1df34fd855c78a0cf43232b98918cba2ac5a2",
+    "anime_face_detector/_vendor/mmpose/top_down_eval.py": "b88057694cbbffbe6eaeec6bd6335e27e8f25347e886cccbc6f7a4dabdc1236a",
+    "anime_face_detector/_vendor/mmpose/topdown_heatmap_simple_head.py": "b378e6962e7a896e2e91a864bb013272d6cd01f72670eed69c7c5caafe54c112",
+    "anime_face_detector/_weights.py": "1d225e6a9224c71db43e0215c2398ca5a63f85f56d9ecffd32eb8dc5a43a05a3",
+    "anime_face_detector/convert.py": "d07865384801e856f6d044dea83371860499f5587d6b47cf34e771cc906c2cc4",
+    "anime_face_detector/detector.py": "4bc8bab2b6ecb93fa56680334b6155b89d6442b3540543c85b256e99bb14b077",
+    "pyproject.toml": "936198f6eb69737887494ed86b339ed1d1383ee3d949b6a2716c7f5416326496"
+  },
+  "weights": {
+    "yolov3": {
+      "repo": "hysts/anime-face-detector-yolov3",
+      "revision": "afdd4226a79ae8bb81f334dbcffd34f8cc000c38",
+      "info": {
+        "rfilename": "model.safetensors",
+        "blobId": "60b75fccc57500723c4f90f3d3ed2682d9676983",
+        "size": 246354512,
+        "lfs": {
+          "sha256": "23bbc708146bcbc1c910f00fe152adbc70d7658d875a0121eaf4ee61d978b2c4",
+          "size": 246354512,
+          "pointerSize": 134
+        }
+      },
+      "card": {
+        "license": "mit",
+        "pipeline_tag": "object-detection",
+        "library_name": "anime-face-detector",
+        "tags": [
+          "anime",
+          "face-detection"
+        ]
+      }
+    },
+    "hrnetv2": {
+      "repo": "hysts/anime-face-detector-hrnetv2",
+      "revision": "9b3435248b26aeb82e2a8578fe9d86d5d57158af",
+      "info": {
+        "rfilename": "model.safetensors",
+        "blobId": "29ca4f680078b7605976939b45d2c1d5077f455c",
+        "size": 38917560,
+        "lfs": {
+          "sha256": "e71271376406a743c01528a0460637fcc06e72aeeea583f85007cc72dc8b7a4a",
+          "size": 38917560,
+          "pointerSize": 133
+        }
+      },
+      "card": {
+        "license": "mit",
+        "pipeline_tag": "keypoint-detection",
+        "library_name": "anime-face-detector",
+        "tags": [
+          "anime",
+          "face-detection",
+          "facial-landmarks"
+        ]
+      }
+    }
+  }
+}

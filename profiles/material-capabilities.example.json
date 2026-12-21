@@ -1,0 +1,109 @@
+{
+  "background_objects": {
+    "intl:MasterBackground:1:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "general background objects are reusable; ownership must be independently scanned"
+    },
+    "intl:MasterBackground:3:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "general background objects are reusable; ownership must be independently scanned"
+    },
+    "intl:MasterBackground:2:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:4:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:5:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:6:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:7:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:8:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:9:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:10:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:11:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:12:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:13:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:14:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:15:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:16:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:17:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:18:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:19:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:20:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    },
+    "intl:MasterBackground:21:zh-Hans": {
+      "enabled": true,
+      "usage_policy": "unlimited",
+      "basis": "Two copies verified in one draft. Ownership must be scanned independently."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "table_policies": {
+    "MasterDegree": "finite",
+    "MasterStamp": "unlimited"
+  },
+  "evidence": "User-confirmed usage rule: counted stickers use recognized remaining inventory; owned expression/stamp material is repeatable. Public tables do not contain an explicit infinity flag. A null quantity alone is never treated as unlimited."
+}

@@ -1,0 +1,113 @@
+{
+  "schema": "ournotes.card-session-profile/1",
+  "size": [
+    1280,
+    720
+  ],
+  "home_anchors": [
+    {
+      "file": "data\\card-session-anchors\\namecard.png",
+      "roi": [
+        60,
+        144,
+        90,
+        22
+      ],
+      "threshold": 0.94
+    },
+    {
+      "file": "data\\card-session-anchors\\set1.png",
+      "roi": [
+        320,
+        73,
+        40,
+        24
+      ],
+      "threshold": 0.94
+    }
+  ],
+  "grid_roi": [
+    435,
+    165,
+    780,
+    460
+  ],
+  "slots": [
+    [
+      447,
+      167,
+      236,
+      133
+    ],
+    [
+      707,
+      167,
+      236,
+      133
+    ],
+    [
+      967,
+      167,
+      236,
+      133
+    ],
+    [
+      447,
+      320,
+      236,
+      133
+    ],
+    [
+      707,
+      320,
+      236,
+      133
+    ],
+    [
+      967,
+      320,
+      236,
+      133
+    ],
+    [
+      447,
+      473,
+      236,
+      133
+    ],
+    [
+      707,
+      473,
+      236,
+      133
+    ],
+    [
+      967,
+      473,
+      236,
+      133
+    ]
+  ],
+  "save_anchor": {
+    "file": "data\\card-session-anchors\\save.png",
+    "roi": [
+      1127,
+      571,
+      91,
+      34
+    ],
+    "threshold": 0.94
+  },
+  "save_point": [
+    1175,
+    588
+  ],
+  "plus_template": "data\\card-session-anchors\\plus.png",
+  "expected_set": 1,
+  "set_number_roi": [
+    410,
+    98,
+    75,
+    30
+  ]
+}

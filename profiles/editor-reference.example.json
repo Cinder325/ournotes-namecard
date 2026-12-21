@@ -1,0 +1,3724 @@
+{
+  "schema": "ournotes.editor-execution-profile/1",
+  "size": [
+    1280,
+    720
+  ],
+  "canvas": [
+    232,
+    94,
+    816,
+    459
+  ],
+  "anchors": [
+    {
+      "file": "data\\editor-anchors\\reset.png",
+      "roi": [
+        210,
+        20,
+        96,
+        28
+      ],
+      "threshold": 0.9
+    },
+    {
+      "file": "data\\editor-anchors\\layers.png",
+      "roi": [
+        1120,
+        20,
+        98,
+        28
+      ],
+      "threshold": 0.9
+    }
+  ],
+  "handles": {
+    "duplicate": {
+      "file": "data\\editor-anchors\\duplicate.png",
+      "center_offset": [
+        20,
+        20
+      ],
+      "threshold": 0.86
+    },
+    "delete": {
+      "file": "data\\editor-anchors\\delete.png",
+      "center_offset": [
+        20,
+        20
+      ],
+      "threshold": 0.86
+    },
+    "scale": {
+      "file": "data\\editor-anchors\\scale.png",
+      "center_offset": [
+        20,
+        20
+      ],
+      "threshold": 0.86
+    },
+    "rotate": {
+      "file": "data\\editor-anchors\\rotate.png",
+      "center_offset": [
+        20,
+        20
+      ],
+      "threshold": 0.86
+    }
+  },
+  "panel_anchor": {
+    "file": "data\\editor-anchors\\panel_anchor.png",
+    "roi": [
+      961,
+      132,
+      110,
+      25
+    ],
+    "threshold": 0.9
+  },
+  "layer_limit": 200,
+  "layer_counter_roi": [
+    1152,
+    94,
+    90,
+    25
+  ],
+  "supported_kinds": [
+    "stamp",
+    "background"
+  ],
+  "canvas_corner_radius": 14,
+  "asset_calibrations": {
+    "intl:MasterStamp:53:zh-Hans": {
+      "width_ratio": 0.7096774193548387,
+      "offset_per_width": [
+        0.0,
+        0.002840909090909091
+      ],
+      "source_sha256": "671d02531f2d70d7abc9c46ff08ff438b5c56e1fed69b8b0c36760b68c937ab6",
+      "measurement": {
+        "width_pixels": 176,
+        "center": [
+          640.0,
+          324.0
+        ],
+        "rmse": 27.496450424194336
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.9999988079071045,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9587612152099609,
+          "delete": 0.9578467011451721,
+          "scale": 0.9443519115447998,
+          "rotate": 0.9600364565849304
+        }
+      }
+    },
+    "intl:MasterStamp:1000000002:zh-Hans": {
+      "width_ratio": 0.6491935483870968,
+      "offset_per_width": [
+        0.027950310559006212,
+        -0.003105590062111801
+      ],
+      "source_sha256": "163320a9cd844d6e8cdb4fcee75f230d877761dfcfcc81707e410976311eaa61",
+      "measurement": {
+        "width_pixels": 161,
+        "center": [
+          644.5,
+          323.0
+        ],
+        "rmse": 18.615907669067383
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.9999988079071045,
+          "rotate": 1.0
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9562652707099915,
+          "delete": 0.9578798413276672,
+          "scale": 0.9441390633583069,
+          "rotate": 0.9600388407707214
+        }
+      }
+    },
+    "intl:MasterStamp:1000000001:zh-Hans": {
+      "width_ratio": 0.9596774193548387,
+      "offset_per_width": [
+        0.004201680672268907,
+        0.004201680672268907
+      ],
+      "source_sha256": "2c444bea532273f73a0828dd6f9245872f9ec167379ff607ca313b85b0d75ba5",
+      "measurement": {
+        "width_pixels": 238,
+        "center": [
+          641.0,
+          324.5
+        ],
+        "rmse": 23.00626564025879
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 0.9999996423721313
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9563516974449158,
+          "delete": 0.9579216241836548,
+          "scale": 0.9436201453208923,
+          "rotate": 0.9600739479064941
+        }
+      }
+    },
+    "intl:MasterStamp:52:zh-Hans": {
+      "width_ratio": 0.6008064516129032,
+      "offset_per_width": [
+        0.030201342281879196,
+        -0.016778523489932886
+      ],
+      "source_sha256": "d7d0e683c8b66e331c8317b0ef59b9687eb384920eaba45683e853bad049c27d",
+      "measurement": {
+        "width_pixels": 149,
+        "center": [
+          644.5,
+          321.0
+        ],
+        "rmse": 25.34333038330078
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9561249613761902,
+          "delete": 0.9578970670700073,
+          "scale": 0.9438283443450928,
+          "rotate": 0.9600400328636169
+        }
+      }
+    },
+    "intl:MasterStamp:60:zh-Hans": {
+      "width_ratio": 0.5846774193548387,
+      "offset_per_width": [
+        0.017241379310344827,
+        -0.020689655172413793
+      ],
+      "source_sha256": "1df4226f3d41423ed945e9b05b9bb446f6ed1452e08611f4badbb41815aed0ba",
+      "measurement": {
+        "width_pixels": 145,
+        "center": [
+          642.5,
+          320.5
+        ],
+        "rmse": 27.35821533203125
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9591776132583618,
+          "delete": 0.9578378200531006,
+          "scale": 0.943822979927063,
+          "rotate": 0.9600338339805603
+        }
+      }
+    },
+    "intl:MasterStamp:51:zh-Hans": {
+      "width_ratio": 0.7701612903225806,
+      "offset_per_width": [
+        0.002617801047120419,
+        0.0
+      ],
+      "source_sha256": "92ba9445dded3f28bf26ae3ad51d45b682875b165230733ad61063796890f735",
+      "measurement": {
+        "width_pixels": 191,
+        "center": [
+          640.5,
+          323.5
+        ],
+        "rmse": 26.70209503173828
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 1.0
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9530690312385559,
+          "delete": 0.9579174518585205,
+          "scale": 0.9438372254371643,
+          "rotate": 0.9600430130958557
+        }
+      }
+    },
+    "intl:MasterStamp:54:zh-Hans": {
+      "width_ratio": 0.7056451612903226,
+      "offset_per_width": [
+        -0.008571428571428572,
+        -0.008571428571428572
+      ],
+      "source_sha256": "7d3be6150fc21757fe59fb03219d3d3d88412bba7ed5f9c3cb8604a1d9752566",
+      "measurement": {
+        "width_pixels": 175,
+        "center": [
+          638.5,
+          322.0
+        ],
+        "rmse": 26.843570709228516
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9566336870193481,
+          "delete": 0.9578264951705933,
+          "scale": 0.9437081813812256,
+          "rotate": 0.9600401520729065
+        }
+      }
+    },
+    "intl:MasterStamp:55:zh-Hans": {
+      "width_ratio": 0.7419354838709677,
+      "offset_per_width": [
+        0.010869565217391304,
+        -0.024456521739130436
+      ],
+      "source_sha256": "3425a1d5c771495a9003d4a5ce5db58d48c6da362cba6be535dbd3b55375844f",
+      "measurement": {
+        "width_pixels": 184,
+        "center": [
+          642.0,
+          319.0
+        ],
+        "rmse": 21.044898986816406
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 1.0
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9540999531745911,
+          "delete": 0.95789635181427,
+          "scale": 0.9313166737556458,
+          "rotate": 0.9600423574447632
+        }
+      }
+    },
+    "intl:MasterStamp:56:zh-Hans": {
+      "width_ratio": 0.7419354838709677,
+      "offset_per_width": [
+        -0.021739130434782608,
+        0.016304347826086956
+      ],
+      "source_sha256": "83452d5fae32cb0d2ecceb80d0d5639821a91557fb93848cc512fdd7805df483",
+      "measurement": {
+        "width_pixels": 184,
+        "center": [
+          636.0,
+          326.5
+        ],
+        "rmse": 28.797863006591797
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.95923912525177,
+          "delete": 0.9578446745872498,
+          "scale": 0.9438276886940002,
+          "rotate": 0.9600368738174438
+        }
+      }
+    },
+    "intl:MasterStamp:57:zh-Hans": {
+      "width_ratio": 0.7701612903225806,
+      "offset_per_width": [
+        0.007853403141361256,
+        -0.020942408376963352
+      ],
+      "source_sha256": "903179e94e661f2c2103eda659787b89f21f3a152c48b2d04a2791945b95b966",
+      "measurement": {
+        "width_pixels": 191,
+        "center": [
+          641.5,
+          319.5
+        ],
+        "rmse": 27.98667335510254
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 0.9999986886978149
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9562698602676392,
+          "delete": 0.95789635181427,
+          "scale": 0.9436795711517334,
+          "rotate": 0.9600432515144348
+        }
+      }
+    },
+    "intl:MasterStamp:58:zh-Hans": {
+      "width_ratio": 0.5685483870967742,
+      "offset_per_width": [
+        -0.01773049645390071,
+        0.014184397163120567
+      ],
+      "source_sha256": "7571fb944037b004b6d9952b8b0f4a8e47c44e5e52ccc3cac386e4fba2c2534e",
+      "measurement": {
+        "width_pixels": 141,
+        "center": [
+          637.5,
+          325.5
+        ],
+        "rmse": 15.185405731201172
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9565885663032532,
+          "delete": 0.9578123092651367,
+          "scale": 0.9308754801750183,
+          "rotate": 0.9600106477737427
+        }
+      }
+    },
+    "intl:MasterStamp:59:zh-Hans": {
+      "width_ratio": 0.5846774193548387,
+      "offset_per_width": [
+        0.010344827586206896,
+        -0.013793103448275862
+      ],
+      "source_sha256": "5167eeb035319874087be3309bc50c9fbf833cdb9816eedf941560a8a61a8849",
+      "measurement": {
+        "width_pixels": 145,
+        "center": [
+          641.5,
+          321.5
+        ],
+        "rmse": 24.756853103637695
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 1.0
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9566260576248169,
+          "delete": 0.9578908681869507,
+          "scale": 0.9344844222068787,
+          "rotate": 0.9600660800933838
+        }
+      }
+    },
+    "intl:MasterStamp:61:zh-Hans": {
+      "width_ratio": 0.7419354838709677,
+      "offset_per_width": [
+        -0.005434782608695652,
+        -0.01358695652173913
+      ],
+      "source_sha256": "7625653ca62a6810751186421f491edce35ba9c7e2f20108e0589b35027c2973",
+      "measurement": {
+        "width_pixels": 184,
+        "center": [
+          639.0,
+          321.0
+        ],
+        "rmse": 34.18498611450195
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 0.9999996423721313
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9568079113960266,
+          "delete": 0.9578014612197876,
+          "scale": 0.9437814354896545,
+          "rotate": 0.959941565990448
+        }
+      }
+    },
+    "intl:MasterStamp:62:zh-Hans": {
+      "width_ratio": 0.43548387096774194,
+      "offset_per_width": [
+        0.0,
+        -0.018518518518518517
+      ],
+      "source_sha256": "f4092041431a582e9f6fb17c8aac5f694ba23c24efbf602ac02a8a313c774a4e",
+      "measurement": {
+        "width_pixels": 108,
+        "center": [
+          640.0,
+          321.5
+        ],
+        "rmse": 26.076202392578125
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9563319683074951,
+          "delete": 0.9578970670700073,
+          "scale": 0.943760097026825,
+          "rotate": 0.9601994156837463
+        }
+      }
+    },
+    "intl:MasterStamp:63:zh-Hans": {
+      "width_ratio": 0.7298387096774194,
+      "offset_per_width": [
+        -0.024861878453038673,
+        -0.0027624309392265192
+      ],
+      "source_sha256": "1ebba8b2266f28c19cfc25abfd41d3fd58fae61947f1857ae8754299422f80e3",
+      "measurement": {
+        "width_pixels": 181,
+        "center": [
+          635.5,
+          323.0
+        ],
+        "rmse": 35.338191986083984
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 0.9999996423721313
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9565672874450684,
+          "delete": 0.9578906893730164,
+          "scale": 0.9436748623847961,
+          "rotate": 0.9600423574447632
+        }
+      }
+    },
+    "intl:MasterStamp:64:zh-Hans": {
+      "width_ratio": 0.7661290322580645,
+      "offset_per_width": [
+        0.0,
+        -0.002631578947368421
+      ],
+      "source_sha256": "64a6058764b4c1087a51eb39f83b3d006fa82457b125679ee0c30129c3fc669a",
+      "measurement": {
+        "width_pixels": 190,
+        "center": [
+          640.0,
+          323.0
+        ],
+        "rmse": 26.119001388549805
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9578335285186768,
+          "delete": 0.9578507542610168,
+          "scale": 0.9437854290008545,
+          "rotate": 0.9600380659103394
+        }
+      }
+    },
+    "intl:MasterStamp:65:zh-Hans": {
+      "width_ratio": 0.4475806451612903,
+      "offset_per_width": [
+        0.08558558558558559,
+        -0.013513513513513514
+      ],
+      "source_sha256": "513db8c74575bbf9537c9630731147581538d1289d234159901a72140235b70b",
+      "measurement": {
+        "width_pixels": 111,
+        "center": [
+          649.5,
+          322.0
+        ],
+        "rmse": 20.24306297302246
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 0.9999986886978149
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9443173408508301,
+          "delete": 0.9579168558120728,
+          "scale": 0.9436159133911133,
+          "rotate": 0.960044264793396
+        }
+      }
+    },
+    "intl:MasterStamp:66:zh-Hans": {
+      "width_ratio": 0.782258064516129,
+      "offset_per_width": [
+        0.0,
+        0.015463917525773196
+      ],
+      "source_sha256": "55c3fbef2991e3f4a21a48b8115031f99de989630cac56b42c9bea6470f3fdd5",
+      "measurement": {
+        "width_pixels": 194,
+        "center": [
+          640.0,
+          326.5
+        ],
+        "rmse": 25.12489128112793
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 0.9999996423721313
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9587361216545105,
+          "delete": 0.9578471183776855,
+          "scale": 0.943625271320343,
+          "rotate": 0.9600419998168945
+        }
+      }
+    },
+    "intl:MasterStamp:67:zh-Hans": {
+      "width_ratio": 0.7741935483870968,
+      "offset_per_width": [
+        0.005208333333333333,
+        0.013020833333333334
+      ],
+      "source_sha256": "0c826643779c49cf94637ddc6f67c8103087045ea621901aaf379181f19beed8",
+      "measurement": {
+        "width_pixels": 192,
+        "center": [
+          641.0,
+          326.0
+        ],
+        "rmse": 34.82684326171875
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 1.0,
+          "rotate": 0.9999986886978149
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9562532901763916,
+          "delete": 0.9578970670700073,
+          "scale": 0.9437969326972961,
+          "rotate": 0.9600423574447632
+        }
+      }
+    },
+    "intl:MasterStamp:68:zh-Hans": {
+      "width_ratio": 0.6129032258064516,
+      "offset_per_width": [
+        0.006578947368421052,
+        0.049342105263157895
+      ],
+      "source_sha256": "243bdc1ecf4c2b743999a54e9d152ae2441f4b0d9eb18b1e1210da6de6bf8f63",
+      "measurement": {
+        "width_pixels": 152,
+        "center": [
+          641.0,
+          331.0
+        ],
+        "rmse": 28.136089324951172
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 284.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            498.0,
+            207.0
+          ],
+          "delete": [
+            782.0,
+            207.0
+          ],
+          "scale": [
+            498.0,
+            440.0
+          ],
+          "rotate": [
+            782.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 1.0,
+          "scale": 0.999999463558197,
+          "rotate": 0.9999991655349731
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.25,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 117.5,
+        "outer_height": 99.00126261821109,
+        "handles": {
+          "duplicate": [
+            581.0,
+            274.0
+          ],
+          "delete": [
+            699.0,
+            274.0
+          ],
+          "scale": [
+            582.0,
+            373.0
+          ],
+          "rotate": [
+            699.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9589102268218994,
+          "delete": 0.957834780216217,
+          "scale": 0.944392740726471,
+          "rotate": 0.9600422382354736
+        }
+      }
+    },
+    "intl:MasterBackground:1:zh-Hans": {
+      "width_ratio": 0.9924242424242424,
+      "offset_per_width": [
+        0.0,
+        0.0
+      ],
+      "source_sha256": "fd7dd9d487bac491562f1783d1aba5ce82efea2c509957f2cea0da768891b7c6",
+      "measurement": {
+        "width_pixels": 262.0,
+        "center": [
+          640.0,
+          323.5
+        ],
+        "basis": "opaque black rectangle boundary"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 1.0,
+          "delete": 0.9999995231628418,
+          "scale": 1.0,
+          "rotate": 0.9999996423721313
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9232187271118164,
+          "delete": 0.9424189329147339,
+          "scale": 0.9631888270378113,
+          "rotate": 0.9350059032440186
+        }
+      }
+    },
+    "intl:MasterBackground:3:zh-Hans": {
+      "width_ratio": 0.9900568181818182,
+      "offset_per_width": [
+        0,
+        -0.00047824007651841227
+      ],
+      "source_sha256": "a061592cad6d6cd6dacb5a103c48b42553b6ee8ff9de61065aa553058792a6b5",
+      "measurement": {
+        "width": 261.375,
+        "cy": 323.375,
+        "mse": 0.0001517827515623162,
+        "mae": 0.0072040060248622795,
+        "center": [
+          640,
+          323.375
+        ],
+        "basis": "native affine texture fit; known physical centre and observed paper surface bounds"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9999994039535522,
+          "delete": 0.9999995231628418,
+          "scale": 0.999999463558197,
+          "rotate": 1.0
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9230772852897644,
+          "delete": 0.9424217343330383,
+          "scale": 0.9632884860038757,
+          "rotate": 0.9350009560585022
+        }
+      }
+    },
+    "intl:MasterBackground:2:zh-Hans": {
+      "width_ratio": 0.9971590909090909,
+      "offset_per_width": [
+        -0.0015194681861347664,
+        -0.0017094017094016662
+      ],
+      "source_sha256": "43d749641d9d3407222d8072f584c4fbea04dc9108fe4860fe563e756f0329c8",
+      "measurement": {
+        "width_pixels": 263.25,
+        "center": [
+          639.6,
+          323.05
+        ],
+        "rmse": 5.941830158233643,
+        "full_rmse": 5.262086229472193,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998869299888611,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998183846473694,
+          "rotate": 0.9998282194137573
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9211503863334656,
+          "delete": 0.9424473643302917,
+          "scale": 0.9630900621414185,
+          "rotate": 0.9351314306259155
+        }
+      }
+    },
+    "intl:MasterBackground:4:zh-Hans": {
+      "width_ratio": 0.9977272727272727,
+      "offset_per_width": [
+        -0.0017084282460138403,
+        -0.001898253606681853
+      ],
+      "source_sha256": "eb8e5e2d753ad2f9fbf6fc3c48333d1c93f49c3434aae136b5af39256eea2354",
+      "measurement": {
+        "width_pixels": 263.4,
+        "center": [
+          639.55,
+          323.0
+        ],
+        "rmse": 4.667614459991455,
+        "full_rmse": 4.133766840500161,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998873472213745,
+          "delete": 0.9998967051506042,
+          "scale": 0.9998170733451843,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9252932071685791,
+          "delete": 0.9424766898155212,
+          "scale": 0.9620569944381714,
+          "rotate": 0.9350875616073608
+        }
+      }
+    },
+    "intl:MasterBackground:5:zh-Hans": {
+      "width_ratio": 0.9982954545454545,
+      "offset_per_width": [
+        -0.0017074558907229954,
+        -0.0020868905331057155
+      ],
+      "source_sha256": "e51cc28ad67991ccf2238517ac4c60c02d4337dc703440371097d058618bdadb",
+      "measurement": {
+        "width_pixels": 263.55,
+        "center": [
+          639.55,
+          322.95
+        ],
+        "rmse": 11.874319076538086,
+        "full_rmse": 10.515511910078986,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998873472213745,
+          "delete": 0.9998967051506042,
+          "scale": 0.9998183846473694,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9223629832267761,
+          "delete": 0.9424774050712585,
+          "scale": 0.9299071431159973,
+          "rotate": 0.9351237416267395
+        }
+      }
+    },
+    "intl:MasterBackground:6:zh-Hans": {
+      "width_ratio": 0.9979166666666667,
+      "offset_per_width": [
+        -0.0015183146707154196,
+        -0.0020876826722338636
+      ],
+      "source_sha256": "1d06a4c641ec76876a75d6c3adc83ab62d2fd2a8518f85fb81a98846a59fc633",
+      "measurement": {
+        "width_pixels": 263.45,
+        "center": [
+          639.6,
+          322.95
+        ],
+        "rmse": 3.8371596336364746,
+        "full_rmse": 3.396192199742118,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998869299888611,
+          "delete": 0.9998967051506042,
+          "scale": 0.9998183846473694,
+          "rotate": 0.9998272657394409
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9252703785896301,
+          "delete": 0.9424766898155212,
+          "scale": 0.9629583954811096,
+          "rotate": 0.9350942373275757
+        }
+      }
+    },
+    "intl:MasterBackground:7:zh-Hans": {
+      "width_ratio": 0.9979166666666667,
+      "offset_per_width": [
+        -0.0015183146707154196,
+        -0.0020876826722338636
+      ],
+      "source_sha256": "6776a5bbc1bf5bec5c7d3cbd4300ff0718d5e8236b6405b71026dc5eb8fe4c60",
+      "measurement": {
+        "width_pixels": 263.45,
+        "center": [
+          639.6,
+          322.95
+        ],
+        "rmse": 3.8877522945404053,
+        "full_rmse": 3.443221506998764,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998873472213745,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998177289962769,
+          "rotate": 0.9998282194137573
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9245139360427856,
+          "delete": 0.9424480199813843,
+          "scale": 0.9207850098609924,
+          "rotate": 0.9351593852043152
+        }
+      }
+    },
+    "intl:MasterBackground:8:zh-Hans": {
+      "width_ratio": 0.9971590909090909,
+      "offset_per_width": [
+        -0.0017094017094018822,
+        -0.0017094017094016662
+      ],
+      "source_sha256": "17e084f90d8f92fa620102d00a97d1f7a694ce7572209ffd096b5bfe323611f8",
+      "measurement": {
+        "width_pixels": 263.25,
+        "center": [
+          639.55,
+          323.05
+        ],
+        "rmse": 5.080868721008301,
+        "full_rmse": 4.4997006541496205,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998873472213745,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998183846473694,
+          "rotate": 0.9998282194137573
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9245420694351196,
+          "delete": 0.9424480199813843,
+          "scale": 0.937419056892395,
+          "rotate": 0.9351314306259155
+        }
+      }
+    },
+    "intl:MasterBackground:9:zh-Hans": {
+      "width_ratio": 0.9933712121212122,
+      "offset_per_width": [
+        -0.0020972354623449174,
+        -0.002478551000953202
+      ],
+      "source_sha256": "4cdd0f21c4d5db75e7401f4cd7cf0c1aaee5311589e9d12d6ac4b8a9bc12267b",
+      "measurement": {
+        "width_pixels": 262.25,
+        "center": [
+          639.45,
+          322.85
+        ],
+        "rmse": 4.947761058807373,
+        "full_rmse": 3.5686407574888492,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998869299888611,
+          "delete": 0.9998967051506042,
+          "scale": 0.9998183846473694,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9245358109474182,
+          "delete": 0.9424473643302917,
+          "scale": 0.9631757736206055,
+          "rotate": 0.9351316690444946
+        }
+      }
+    },
+    "intl:MasterBackground:10:zh-Hans": {
+      "width_ratio": 0.9926136363636364,
+      "offset_per_width": [
+        -0.0022896393817974535,
+        -0.002480442663613727
+      ],
+      "source_sha256": "a743860c421b5a7968655024d56755feb9ca0e386cf8ed5b7027f1fad3417708",
+      "measurement": {
+        "width_pixels": 262.05,
+        "center": [
+          639.4,
+          322.85
+        ],
+        "rmse": 6.704687595367432,
+        "full_rmse": 4.805576567305374,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998878240585327,
+          "delete": 0.9998967051506042,
+          "scale": 0.9998177289962769,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9252932071685791,
+          "delete": 0.9424766898155212,
+          "scale": 0.9630782008171082,
+          "rotate": 0.9351062774658203
+        }
+      }
+    },
+    "intl:MasterBackground:11:zh-Hans": {
+      "width_ratio": 0.9933712121212122,
+      "offset_per_width": [
+        -0.0020972354623449174,
+        -0.002478551000953202
+      ],
+      "source_sha256": "12f08e4c0eac506dc08cc59889e26d9cd79998d433d7db0c4585a16d15e825a5",
+      "measurement": {
+        "width_pixels": 262.25,
+        "center": [
+          639.45,
+          322.85
+        ],
+        "rmse": 5.633100986480713,
+        "full_rmse": 3.9229663433414728,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998878240585327,
+          "delete": 0.9998967051506042,
+          "scale": 0.9998170733451843,
+          "rotate": 0.9998286366462708
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9252932071685791,
+          "delete": 0.9424766898155212,
+          "scale": 0.9616761803627014,
+          "rotate": 0.9350697994232178
+        }
+      }
+    },
+    "intl:MasterBackground:12:zh-Hans": {
+      "width_ratio": 0.9926136363636364,
+      "offset_per_width": [
+        -0.0022896393817974535,
+        -0.002480442663613727
+      ],
+      "source_sha256": "1ad1c4fa9e27a1c5f5a8d117f746607d1a3ef45c179d0b01eb99b75ed116624e",
+      "measurement": {
+        "width_pixels": 262.05,
+        "center": [
+          639.4,
+          322.85
+        ],
+        "rmse": 3.990352153778076,
+        "full_rmse": 2.9260936244658344,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998873472213745,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998177289962769,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9256260395050049,
+          "delete": 0.9424996376037598,
+          "scale": 0.9631094336509705,
+          "rotate": 0.9351266026496887
+        }
+      }
+    },
+    "intl:MasterBackground:13:zh-Hans": {
+      "width_ratio": 0.9941287878787879,
+      "offset_per_width": [
+        -0.0019051247856734616,
+        -0.0024766622213754134
+      ],
+      "source_sha256": "2c11669052c84a419688235de3b45419ab2b095883732e497c180772c5ee937c",
+      "measurement": {
+        "width_pixels": 262.45,
+        "center": [
+          639.5,
+          322.85
+        ],
+        "rmse": 8.020570755004883,
+        "full_rmse": 5.699275832503345,
+        "subpixel_refined": true
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 300.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            490.0,
+            207.0
+          ],
+          "delete": [
+            790.0,
+            207.0
+          ],
+          "scale": [
+            490.0,
+            440.0
+          ],
+          "rotate": [
+            790.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998864531517029,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998177289962769,
+          "rotate": 0.9998282194137573
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 122.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            579.0,
+            274.0
+          ],
+          "delete": [
+            701.0,
+            274.0
+          ],
+          "scale": [
+            579.0,
+            373.0
+          ],
+          "rotate": [
+            701.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9222095012664795,
+          "delete": 0.9424766898155212,
+          "scale": 0.9600107073783875,
+          "rotate": 0.9351240396499634
+        }
+      }
+    },
+    "intl:MasterBackground:14:zh-Hans": {
+      "width_ratio": 0.9700549450549452,
+      "offset_per_width": [
+        -0.0011328235627300403,
+        -0.0015576323987539261
+      ],
+      "source_sha256": "c917d101914d1f6048747315a145dc6a5b30bed5860fdfe25af91065320aaf8b",
+      "measurement": {
+        "width_pixels": 353.1,
+        "height_pixels": 197.425,
+        "center": [
+          639.6,
+          322.95
+        ],
+        "rmse": 5.094027519226074,
+        "lowpass_rmse": 4.206990718841553,
+        "full_rmse": 5.04449322159055,
+        "subpixel_refined": true,
+        "acceptance_basis": "raw_rmse"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 400.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            440.0,
+            207.0
+          ],
+          "delete": [
+            840.0,
+            207.0
+          ],
+          "scale": [
+            440.0,
+            440.0
+          ],
+          "rotate": [
+            840.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998883008956909,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998189806938171,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 156.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            562.0,
+            274.0
+          ],
+          "delete": [
+            718.0,
+            274.0
+          ],
+          "scale": [
+            562.0,
+            373.0
+          ],
+          "rotate": [
+            718.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9680367708206177,
+          "delete": 0.9779776930809021,
+          "scale": 0.9853807091712952,
+          "rotate": 0.9725003242492676
+        }
+      }
+    },
+    "intl:MasterBackground:15:zh-Hans": {
+      "width_ratio": 0.970467032967033,
+      "offset_per_width": [
+        -0.0011323425336163546,
+        -0.001981599433828701
+      ],
+      "source_sha256": "99952f1371b15f06b283c40480e8eb88b448882cbaebfacda7e30cdc21830307",
+      "measurement": {
+        "width_pixels": 353.25,
+        "center": [
+          639.6,
+          322.8
+        ],
+        "rmse": 10.212974548339844,
+        "lowpass_rmse": 7.220456123352051,
+        "full_rmse": 10.198232664433547,
+        "subpixel_refined": true,
+        "acceptance_basis": "raw_rmse"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 400.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            440.0,
+            207.0
+          ],
+          "delete": [
+            840.0,
+            207.0
+          ],
+          "scale": [
+            440.0,
+            440.0
+          ],
+          "rotate": [
+            840.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998873472213745,
+          "delete": 0.9998967051506042,
+          "scale": 0.9998196363449097,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 156.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            562.0,
+            274.0
+          ],
+          "delete": [
+            718.0,
+            274.0
+          ],
+          "scale": [
+            562.0,
+            373.0
+          ],
+          "rotate": [
+            718.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9741684198379517,
+          "delete": 0.9780032634735107,
+          "scale": 0.9858554601669312,
+          "rotate": 0.972789466381073
+        }
+      }
+    },
+    "intl:MasterBackground:16:zh-Hans": {
+      "width_ratio": 0.9701923076923076,
+      "offset_per_width": [
+        -0.0011326631742884815,
+        -0.0016282033130397527
+      ],
+      "source_sha256": "be851532fbac01fade2250d6b3339581c9aa586d17bf77776b8b3c0a5f528ea5",
+      "measurement": {
+        "width_pixels": 353.15,
+        "height_pixels": 197.325,
+        "center": [
+          639.6,
+          322.925
+        ],
+        "rmse": 5.572183609008789,
+        "lowpass_rmse": 4.444225311279297,
+        "full_rmse": 5.564143110762875,
+        "subpixel_refined": true,
+        "acceptance_basis": "raw_rmse"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 400.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            440.0,
+            207.0
+          ],
+          "delete": [
+            840.0,
+            207.0
+          ],
+          "scale": [
+            440.0,
+            440.0
+          ],
+          "rotate": [
+            840.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998873472213745,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998189806938171,
+          "rotate": 0.9998286962509155
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 156.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            562.0,
+            274.0
+          ],
+          "delete": [
+            718.0,
+            274.0
+          ],
+          "scale": [
+            562.0,
+            373.0
+          ],
+          "rotate": [
+            718.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9741402864456177,
+          "delete": 0.9780716896057129,
+          "scale": 0.984904408454895,
+          "rotate": 0.9723383188247681
+        }
+      }
+    },
+    "intl:MasterBackground:17:zh-Hans": {
+      "width_ratio": 0.970467032967033,
+      "offset_per_width": [
+        -0.0011323425336163546,
+        -0.001698513800424693
+      ],
+      "source_sha256": "e93ad28a7a218c498dca6542d7d74f12b71761041cc157bea26ed68ca689340a",
+      "measurement": {
+        "width_pixels": 353.25,
+        "center": [
+          639.6,
+          322.9
+        ],
+        "rmse": 6.736553192138672,
+        "lowpass_rmse": 5.118347644805908,
+        "full_rmse": 6.727147127663273,
+        "subpixel_refined": true,
+        "acceptance_basis": "raw_rmse"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 400.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            440.0,
+            207.0
+          ],
+          "delete": [
+            840.0,
+            207.0
+          ],
+          "scale": [
+            440.0,
+            440.0
+          ],
+          "rotate": [
+            840.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998878240585327,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998196363449097,
+          "rotate": 0.9998282194137573
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 156.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            562.0,
+            274.0
+          ],
+          "delete": [
+            718.0,
+            274.0
+          ],
+          "scale": [
+            562.0,
+            373.0
+          ],
+          "rotate": [
+            718.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9742280840873718,
+          "delete": 0.9778733849525452,
+          "scale": 0.9830988645553589,
+          "rotate": 0.971673309803009
+        }
+      }
+    },
+    "intl:MasterBackground:18:zh-Hans": {
+      "width_ratio": 0.9701923076923076,
+      "offset_per_width": [
+        -0.0011326631742884815,
+        -0.001557411864646783
+      ],
+      "source_sha256": "911357248f5a73a0fa7cb22bcfd6111d41bf5019c3ac390bb519c0d78eea763a",
+      "measurement": {
+        "width_pixels": 353.15,
+        "height_pixels": 197.525,
+        "center": [
+          639.6,
+          322.95
+        ],
+        "rmse": 4.615877628326416,
+        "lowpass_rmse": 3.781071424484253,
+        "full_rmse": 4.497054227953983,
+        "subpixel_refined": true,
+        "acceptance_basis": "raw_rmse"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 400.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            440.0,
+            207.0
+          ],
+          "delete": [
+            840.0,
+            207.0
+          ],
+          "scale": [
+            440.0,
+            440.0
+          ],
+          "rotate": [
+            840.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998873472213745,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998196363449097,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 156.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            562.0,
+            274.0
+          ],
+          "delete": [
+            718.0,
+            274.0
+          ],
+          "scale": [
+            562.0,
+            373.0
+          ],
+          "rotate": [
+            718.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.974986732006073,
+          "delete": 0.9783950448036194,
+          "scale": 0.9807289242744446,
+          "rotate": 0.9724281430244446
+        }
+      }
+    },
+    "intl:MasterBackground:19:zh-Hans": {
+      "width_ratio": 0.970467032967033,
+      "offset_per_width": [
+        -0.0011323425336163546,
+        -0.0015569709837226083
+      ],
+      "source_sha256": "e0aa346d913b62925f6ea204b068d3e77d3dd93d8ef2f287779fbe312c3f61cc",
+      "measurement": {
+        "width_pixels": 353.25,
+        "center": [
+          639.6,
+          322.95
+        ],
+        "rmse": 10.533601760864258,
+        "lowpass_rmse": 7.331608772277832,
+        "full_rmse": 10.50634276077315,
+        "subpixel_refined": true,
+        "acceptance_basis": "raw_rmse"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 400.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            440.0,
+            207.0
+          ],
+          "delete": [
+            840.0,
+            207.0
+          ],
+          "scale": [
+            440.0,
+            440.0
+          ],
+          "rotate": [
+            840.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998883008956909,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998183846473694,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 156.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            562.0,
+            274.0
+          ],
+          "delete": [
+            718.0,
+            274.0
+          ],
+          "scale": [
+            562.0,
+            373.0
+          ],
+          "rotate": [
+            718.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9751429557800293,
+          "delete": 0.9780548214912415,
+          "scale": 0.9845774173736572,
+          "rotate": 0.9717071056365967
+        }
+      }
+    },
+    "intl:MasterBackground:20:zh-Hans": {
+      "width_ratio": 0.9700549450549452,
+      "offset_per_width": [
+        -0.0011328235627300403,
+        -0.0008496176720476107
+      ],
+      "source_sha256": "0434dc64a9393d0be0843d7f91aba08f3bb064fccd53025839c92cb102d72417",
+      "measurement": {
+        "width_pixels": 353.1,
+        "center": [
+          639.6,
+          323.2
+        ],
+        "rmse": 7.208673000335693,
+        "lowpass_rmse": 4.80926513671875,
+        "full_rmse": 7.165150440874458,
+        "subpixel_refined": true,
+        "acceptance_basis": "raw_rmse"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 400.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            440.0,
+            207.0
+          ],
+          "delete": [
+            840.0,
+            207.0
+          ],
+          "scale": [
+            440.0,
+            440.0
+          ],
+          "rotate": [
+            840.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998878240585327,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998196363449097,
+          "rotate": 0.9998272657394409
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 156.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            562.0,
+            274.0
+          ],
+          "delete": [
+            718.0,
+            274.0
+          ],
+          "scale": [
+            562.0,
+            373.0
+          ],
+          "rotate": [
+            718.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9754969477653503,
+          "delete": 0.9789254665374756,
+          "scale": 0.9863096475601196,
+          "rotate": 0.9732778072357178
+        }
+      }
+    },
+    "intl:MasterBackground:21:zh-Hans": {
+      "width_ratio": 0.9699175824175824,
+      "offset_per_width": [
+        -0.0011329839966009835,
+        -0.0015578529953264731
+      ],
+      "source_sha256": "cde0504a77104d4429e5d30637d9e3b389f0a106d6a536d4f18e03301b4eacc9",
+      "measurement": {
+        "width_pixels": 353.05,
+        "height_pixels": 197.425,
+        "center": [
+          639.6,
+          322.95
+        ],
+        "rmse": 5.566750526428223,
+        "lowpass_rmse": 4.455026626586914,
+        "full_rmse": 5.556666160005877,
+        "subpixel_refined": true,
+        "acceptance_basis": "raw_rmse"
+      },
+      "default_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 400.0,
+        "outer_height": 233.0,
+        "handles": {
+          "duplicate": [
+            440.0,
+            207.0
+          ],
+          "delete": [
+            840.0,
+            207.0
+          ],
+          "scale": [
+            440.0,
+            440.0
+          ],
+          "rotate": [
+            840.0,
+            440.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9998883008956909,
+          "delete": 0.9998973608016968,
+          "scale": 0.9998177289962769,
+          "rotate": 0.9998277425765991
+        }
+      },
+      "minimum_selection": {
+        "center": [
+          640.0,
+          323.5
+        ],
+        "angle": -0.0,
+        "outer_width": 156.0,
+        "outer_height": 99.0,
+        "handles": {
+          "duplicate": [
+            562.0,
+            274.0
+          ],
+          "delete": [
+            718.0,
+            274.0
+          ],
+          "scale": [
+            562.0,
+            373.0
+          ],
+          "rotate": [
+            718.0,
+            373.0
+          ]
+        },
+        "scores": {
+          "duplicate": 0.9715248346328735,
+          "delete": 0.9786711931228638,
+          "scale": 0.9862242937088013,
+          "rotate": 0.9732546806335449
+        }
+      }
+    }
+  },
+  "verified_background_keys": [
+    "intl:MasterBackground:1:zh-Hans",
+    "intl:MasterBackground:2:zh-Hans",
+    "intl:MasterBackground:3:zh-Hans",
+    "intl:MasterBackground:4:zh-Hans",
+    "intl:MasterBackground:5:zh-Hans",
+    "intl:MasterBackground:6:zh-Hans",
+    "intl:MasterBackground:7:zh-Hans",
+    "intl:MasterBackground:8:zh-Hans",
+    "intl:MasterBackground:9:zh-Hans",
+    "intl:MasterBackground:10:zh-Hans",
+    "intl:MasterBackground:11:zh-Hans",
+    "intl:MasterBackground:12:zh-Hans",
+    "intl:MasterBackground:13:zh-Hans",
+    "intl:MasterBackground:14:zh-Hans",
+    "intl:MasterBackground:15:zh-Hans",
+    "intl:MasterBackground:16:zh-Hans",
+    "intl:MasterBackground:17:zh-Hans",
+    "intl:MasterBackground:18:zh-Hans",
+    "intl:MasterBackground:19:zh-Hans",
+    "intl:MasterBackground:20:zh-Hans",
+    "intl:MasterBackground:21:zh-Hans"
+  ],
+  "calibration_status": "reference observations from one 1280x720 Chinese UI; recapture templates locally and verify on your game version",
+  "measured_size_bounds": {
+    "intl:MasterStamp:1000000002:zh-Hans": {
+      "minimum_width": 0.0638397968058191,
+      "observed_width": 0.0648397968058191
+    },
+    "intl:MasterStamp:1000000001:zh-Hans": {
+      "minimum_width": 0.09485013440860215,
+      "observed_width": 0.09585013440860216
+    },
+    "intl:MasterStamp:53:zh-Hans": {
+      "minimum_width": 0.06988077166350412,
+      "observed_width": 0.07088077166350412
+    },
+    "intl:MasterStamp:52:zh-Hans": {
+      "minimum_width": 0.0590070169196711,
+      "observed_width": 0.0600070169196711
+    },
+    "intl:MasterStamp:60:zh-Hans": {
+      "minimum_width": 0.0573960902909551,
+      "observed_width": 0.0583960902909551
+    },
+    "intl:MasterStamp:51:zh-Hans": {
+      "minimum_width": 0.07592174652118912,
+      "observed_width": 0.07692174652118912
+    },
+    "intl:MasterStamp:54:zh-Hans": {
+      "minimum_width": 0.06947804000632511,
+      "observed_width": 0.07047804000632511
+    },
+    "intl:MasterStamp:55:zh-Hans": {
+      "minimum_width": 0.07310262492093611,
+      "observed_width": 0.07410262492093611
+    },
+    "intl:MasterStamp:56:zh-Hans": {
+      "minimum_width": 0.07310262492093611,
+      "observed_width": 0.07410262492093611
+    },
+    "intl:MasterStamp:57:zh-Hans": {
+      "minimum_width": 0.07592174652118912,
+      "observed_width": 0.07692174652118912
+    },
+    "intl:MasterStamp:58:zh-Hans": {
+      "minimum_width": 0.055785163662239096,
+      "observed_width": 0.056785163662239097
+    },
+    "intl:MasterStamp:59:zh-Hans": {
+      "minimum_width": 0.0573960902909551,
+      "observed_width": 0.0583960902909551
+    },
+    "intl:MasterStamp:61:zh-Hans": {
+      "minimum_width": 0.07310262492093611,
+      "observed_width": 0.07410262492093611
+    },
+    "intl:MasterStamp:62:zh-Hans": {
+      "minimum_width": 0.04249501897533207,
+      "observed_width": 0.04349501897533207
+    },
+    "intl:MasterStamp:63:zh-Hans": {
+      "minimum_width": 0.07189442994939911,
+      "observed_width": 0.07289442994939911
+    },
+    "intl:MasterStamp:64:zh-Hans": {
+      "minimum_width": 0.07551901486401012,
+      "observed_width": 0.07651901486401012
+    },
+    "intl:MasterStamp:65:zh-Hans": {
+      "minimum_width": 0.04370321394686907,
+      "observed_width": 0.04470321394686907
+    },
+    "intl:MasterStamp:66:zh-Hans": {
+      "minimum_width": 0.07712994149272612,
+      "observed_width": 0.07812994149272612
+    },
+    "intl:MasterStamp:67:zh-Hans": {
+      "minimum_width": 0.07632447817836811,
+      "observed_width": 0.07732447817836811
+    },
+    "intl:MasterStamp:68:zh-Hans": {
+      "minimum_width": 0.0602152118912081,
+      "observed_width": 0.0612152118912081
+    },
+    "intl:MasterBackground:1:zh-Hans": {
+      "minimum_width": 0.10359373143196672,
+      "observed_width": 0.10459373143196672
+    },
+    "intl:MasterBackground:3:zh-Hans": {
+      "minimum_width": 0.1033442234848485,
+      "observed_width": 0.1043442234848485
+    },
+    "intl:MasterBackground:2:zh-Hans": {
+      "minimum_width": 0.10409274732620322,
+      "observed_width": 0.10509274732620322
+    },
+    "intl:MasterBackground:4:zh-Hans": {
+      "minimum_width": 0.10415262923351158,
+      "observed_width": 0.10515262923351158
+    },
+    "intl:MasterBackground:5:zh-Hans": {
+      "minimum_width": 0.10421251114081997,
+      "observed_width": 0.10521251114081998
+    },
+    "intl:MasterBackground:6:zh-Hans": {
+      "minimum_width": 0.10417258986928106,
+      "observed_width": 0.10517258986928106
+    },
+    "intl:MasterBackground:7:zh-Hans": {
+      "minimum_width": 0.10417258986928106,
+      "observed_width": 0.10517258986928106
+    },
+    "intl:MasterBackground:8:zh-Hans": {
+      "minimum_width": 0.10409274732620322,
+      "observed_width": 0.10509274732620322
+    },
+    "intl:MasterBackground:9:zh-Hans": {
+      "minimum_width": 0.10369353461081403,
+      "observed_width": 0.10469353461081403
+    },
+    "intl:MasterBackground:10:zh-Hans": {
+      "minimum_width": 0.1036136920677362,
+      "observed_width": 0.1046136920677362
+    },
+    "intl:MasterBackground:11:zh-Hans": {
+      "minimum_width": 0.10369353461081403,
+      "observed_width": 0.10469353461081403
+    },
+    "intl:MasterBackground:12:zh-Hans": {
+      "minimum_width": 0.1036136920677362,
+      "observed_width": 0.1046136920677362
+    },
+    "intl:MasterBackground:13:zh-Hans": {
+      "minimum_width": 0.10377337715389186,
+      "observed_width": 0.10477337715389186
+    },
+    "intl:MasterBackground:14:zh-Hans": {
+      "minimum_width": 0.1416551389786684,
+      "observed_width": 0.1426551389786684
+    },
+    "intl:MasterBackground:15:zh-Hans": {
+      "minimum_width": 0.14171574014221072,
+      "observed_width": 0.14271574014221072
+    },
+    "intl:MasterBackground:16:zh-Hans": {
+      "minimum_width": 0.1416753393665158,
+      "observed_width": 0.1426753393665158
+    },
+    "intl:MasterBackground:17:zh-Hans": {
+      "minimum_width": 0.14171574014221072,
+      "observed_width": 0.14271574014221072
+    },
+    "intl:MasterBackground:18:zh-Hans": {
+      "minimum_width": 0.1416753393665158,
+      "observed_width": 0.1426753393665158
+    },
+    "intl:MasterBackground:19:zh-Hans": {
+      "minimum_width": 0.14171574014221072,
+      "observed_width": 0.14271574014221072
+    },
+    "intl:MasterBackground:20:zh-Hans": {
+      "minimum_width": 0.1416551389786684,
+      "observed_width": 0.1426551389786684
+    },
+    "intl:MasterBackground:21:zh-Hans": {
+      "minimum_width": 0.14163493859082094,
+      "observed_width": 0.14263493859082094
+    }
+  },
+  "content_verification": "buttons_first",
+  "measured_prefix_verification": true,
+  "joint_handle_fallback": true,
+  "glyph_handle_tracking": true,
+  "coarse_background_scaling": true,
+  "stalled_background_scale_retry": true,
+  "quantized_background_scaling": true,
+  "consistent_geometry_stops": true,
+  "zoom_out_anchor": {
+    "file": "data/editor-anchors/zoom_out.png",
+    "roi": [
+      764,
+      24,
+      30,
+      30
+    ],
+    "threshold": 0.94
+  }
+}

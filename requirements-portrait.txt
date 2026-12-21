@@ -1,0 +1,9 @@
+# Optional isolated portrait-model runtime. Upstream recommends Python >=3.12.
+# Do not install these into the Maa SDK interpreter.
+torch>=2.2.0
+torchvision>=0.17.0
+safetensors>=0.5.3
+huggingface-hub>=0.30.0
+numpy>=1.26.4
+opencv-python-headless>=4.10.0.84
+imageio-ffmpeg>=0.5
